@@ -6,13 +6,6 @@ import AdminDashboard from '../components/dashboard/AdminDashboard';
 import RecruiterDashboard from '../components/dashboard/RecruiterDashboard';
 import Loader from '../components/common/Loader';
 
-/**
- * Dashboard Page
- * Role-based dashboard that displays different content based on user role:
- * - USER: Shows job applications and status
- * - RECRUITER: Shows posted jobs and applicants (UI only)
- * - ADMIN: Shows system overview and management tools
- */
 const Dashboard = () => {
   const { user, isLoading } = useAuth();
 
